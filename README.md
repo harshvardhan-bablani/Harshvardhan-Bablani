@@ -1,1 +1,1 @@
-[![harshvardhan-bablani's GitHubCard](https://githubcard.com/harshvardhan-bablani.svg?d=h8n47HG4lnPa)](https://githubcard.com/harshvardhan-bablani/card?utm_source=github&utm_medium=readme)
+[![GitHubCard profile card for harshvardhan-bablani](https://githubcard.com/g/gMhO63KOcV9qPyS3.svg)](https://githubcard.com/harshvardhan-bablani/card?utm_source=github&utm_medium=readme)
